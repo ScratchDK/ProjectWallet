@@ -28,7 +28,7 @@ GET api/v1/wallets/{WALLET_UUID}
 
 1. Склонируйте репозиторий:
     ```bash
-    git clone https://github.com/ScratchDK/online-school.git
+    https://github.com/ScratchDK/ProjectWallet.git
     cd projectwallet
    
 2. Создайте файл .env на основе .env.example:
